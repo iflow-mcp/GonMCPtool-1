@@ -1,8 +1,11 @@
 {
-  "name": "simple-mcp-server",
+  "name": "@iflow-mcp/simple-mcp-server",
   "version": "1.0.0",
   "description": "簡單的 Anthropic Message Control Protocol (MCP) 服務器",
   "main": "dist/main.js",
+  "bin": {
+    "simple-mcp-server": "dist/main.js"
+  },
   "type": "module",
   "scripts": {
     "build": "tsc",

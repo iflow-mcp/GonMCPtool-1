@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 // 主要導入網統模組
 import { McpServer, ResourceTemplate } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
